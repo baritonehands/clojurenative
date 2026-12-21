@@ -125,8 +125,8 @@ OPTIONS
   -p,     --port <port number>
                               The port number to bind when running a jank nrepl server.
                               Pass 0 or omit to use a random available port.
-  -b,     --bind <address> [default: 127.0.0.1]
-                              The ip address to bind when running a jank nrepl server.
+          --host <address> [default: 127.0.0.1]
+                              The host ip address to bind when running a jank nrepl server.
                               Pass 0.0.0.0 to allow all addresses.
           --profile           Enable compiler and runtime profiling.
           --profile-output <path> [default: jank.profile]
@@ -425,7 +425,7 @@ OPTIONS
 
           opts.repl_port = parsed_long;
         }
-        else if(check_flag(it, end, value, "-b", "--bind", true))
+        else if(check_flag(it, end, value, "--host", true))
         {
           opts.repl_address = value;
         }

@@ -103,7 +103,8 @@ namespace jank::nrepl::server
 
   native_server::native_server()
     : impl_{ std::make_shared<native_server::impl>(
-        tcp::endpoint(ip::make_address(jank::util::cli::opts.repl_address), jank::util::cli::opts.repl_port)) }
+        tcp::endpoint(ip::make_address(jank::util::cli::opts.repl_address),
+                      jank::util::cli::opts.repl_port)) }
   {
   }
 
